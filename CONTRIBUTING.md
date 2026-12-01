@@ -16,8 +16,8 @@ You need:
 - Xcode 16 or later, or the Swift 6 toolchain
 
 ```sh
-git clone https://github.com/biseshbhattaraiii/glori.git
-cd glori
+git clone https://github.com/biseshbhattaraiii/Glori.git
+cd Glori
 swift build              # debug build, fastest way to check it compiles
 ./scripts/build-app.sh   # release build, writes dist/Glori.app
 open dist/Glori.app
@@ -77,5 +77,5 @@ Glori stays:
 
 1. Bump `CFBundleShortVersionString` and `CFBundleVersion` in `Resources/Info.plist`.
 2. Move the `Unreleased` notes in `CHANGELOG.md` under the new version.
-3. Commit, then tag and push: `git tag v0.4.0 && git push origin v0.4.0`.
+3. Commit, then tag and push: `git tag v0.5.0 && git push origin v0.5.0`.
 4. The `Release` workflow builds `Glori-<version>.zip` and attaches it to a GitHub release.

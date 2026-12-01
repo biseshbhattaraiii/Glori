@@ -4,6 +4,8 @@ All notable changes to Glori are listed here. The format follows [Keep a Changel
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-01
+
 ### Changed
 - Glori is now free and open source under the MIT License.
 - Source folder renamed from `Sources/StageVeil` to `Sources/Glori`.

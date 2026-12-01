@@ -6,7 +6,7 @@
 
 A tiny, native macOS menu-bar app. No windows get moved. No account. No network. Free and open source.
 
-[![CI](https://github.com/biseshbhattaraiii/glori/actions/workflows/ci.yml/badge.svg)](https://github.com/biseshbhattaraiii/glori/actions/workflows/ci.yml)
+[![CI](https://github.com/biseshbhattaraiii/Glori/actions/workflows/ci.yml/badge.svg)](https://github.com/biseshbhattaraiii/Glori/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-black?logo=apple)
 ![Swift 6](https://img.shields.io/badge/Swift-6-orange?logo=swift)
@@ -46,7 +46,7 @@ Try it yourself in 60 seconds after installing:
 
 ### Download (easiest)
 
-1. Grab `Glori-<version>.zip` from the [latest release](https://github.com/biseshbhattaraiii/glori/releases/latest).
+1. Grab `Glori-<version>.zip` from the [latest release](https://github.com/biseshbhattaraiii/Glori/releases/latest).
 2. Unzip it and drag **Glori.app** into **Applications**.
 3. Open it. Glori is not notarized by Apple yet, so the first time macOS will block it. Either:
    - Right-click Glori.app, choose **Open**, then **Open** again, or
@@ -60,8 +60,8 @@ Glori lives in the menu bar. It has no Dock icon.
 Needs Xcode 16+ (Swift 6) on Apple Silicon.
 
 ```sh
-git clone https://github.com/biseshbhattaraiii/glori.git
-cd glori
+git clone https://github.com/biseshbhattaraiii/Glori.git
+cd Glori
 ./scripts/build-app.sh
 open dist/Glori.app
 ```
