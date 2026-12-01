@@ -12,5 +12,5 @@ ZIP="dist/Glori-$VERSION.zip"
 
 rm -f "$ZIP"
 ditto -c -k --sequesterRsrc --keepParent dist/Glori.app "$ZIP"
-shasum -a 256 "$ZIP" | tee "$ZIP.sha256"
+(cd dist && shasum -a 256 "Glori-$VERSION.zip" | tee "Glori-$VERSION.zip.sha256")
 echo "$ZIP"
