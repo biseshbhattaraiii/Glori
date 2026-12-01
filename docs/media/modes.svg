@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Glori modes</title>
+  <desc id="d">Three desktops side by side. Standard shows a cluttered desktop. Ambience blurs the wallpaper and icons but keeps every window clear. Focus keeps only the active window clear and veils everything else.</desc>
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f59e0b"/>
+      <stop offset="0.5" stop-color="#ec4899"/>
+      <stop offset="1" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="calm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c7d2fe"/>
+      <stop offset="1" stop-color="#a5b4fc"/>
+    </linearGradient>
+    <filter id="blur" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="4" stdDeviation="5" flood-opacity="0.25"/></filter>
+    <clipPath id="screen"><rect x="0" y="0" width="360" height="230" rx="10"/></clipPath>
+
+    <!-- desktop clutter: icons -->
+    <g id="icons">
+      <rect x="318" y="40" width="22" height="22" rx="5" fill="#fff" opacity="0.85"/>
+      <rect x="318" y="74" width="22" height="22" rx="5" fill="#fde68a"/>
+      <rect x="318" y="108" width="22" height="22" rx="5" fill="#fff" opacity="0.85"/>
+      <rect x="318" y="142" width="22" height="22" rx="5" fill="#bbf7d0"/>
+      <rect x="286" y="40" width="22" height="22" rx="5" fill="#bfdbfe"/>
+      <rect x="286" y="74" width="22" height="22" rx="5" fill="#fff" opacity="0.85"/>
+      <rect x="286" y="108" width="22" height="22" rx="5" fill="#fecaca"/>
+    </g>
+    <!-- background window -->
+    <g id="winBack">
+      <rect x="20" y="34" width="150" height="110" rx="7" fill="#f8fafc"/>
+      <rect x="20" y="34" width="150" height="16" rx="7" fill="#e2e8f0"/>
+      <circle cx="30" cy="42" r="3" fill="#f87171"/><circle cx="40" cy="42" r="3" fill="#fbbf24"/><circle cx="50" cy="42" r="3" fill="#4ade80"/>
+      <rect x="32" y="62" width="90" height="7" rx="3" fill="#cbd5e1"/>
+      <rect x="32" y="76" width="120" height="7" rx="3" fill="#cbd5e1"/>
+      <rect x="32" y="90" width="70" height="7" rx="3" fill="#cbd5e1"/>
+    </g>
+    <!-- active window -->
+    <g id="winFront">
+      <rect x="110" y="88" width="170" height="120" rx="7" fill="#ffffff"/>
+      <rect x="110" y="88" width="170" height="16" rx="7" fill="#e2e8f0"/>
+      <circle cx="120" cy="96" r="3" fill="#f87171"/><circle cx="130" cy="96" r="3" fill="#fbbf24"/><circle cx="140" cy="96" r="3" fill="#4ade80"/>
+      <rect x="124" y="116" width="142" height="58" rx="5" fill="#e0e7ff"/>
+      <polygon points="186,134 186,156 206,145" fill="#6366f1"/>
+      <rect x="124" y="182" width="100" height="7" rx="3" fill="#cbd5e1"/>
+    </g>
+    <!-- menu bar -->
+    <g id="menubar">
+      <rect x="0" y="0" width="360" height="18" fill="#0f172a" opacity="0.55"/>
+      <rect x="12" y="6" width="30" height="6" rx="3" fill="#fff" opacity="0.8"/>
+      <rect x="52" y="6" width="24" height="6" rx="3" fill="#fff" opacity="0.6"/>
+      <rect x="84" y="6" width="24" height="6" rx="3" fill="#fff" opacity="0.6"/>
+      <rect x="300" y="5" width="10" height="8" rx="2" fill="#fff"/>
+      <rect x="318" y="6" width="30" height="6" rx="3" fill="#fff" opacity="0.6"/>
+    </g>
+  </defs>
+
+  <rect width="1200" height="460" fill="#0b1020" rx="18"/>
+  <text x="600" y="44" fill="#f8fafc" font-size="24" font-weight="700" text-anchor="middle">One shortcut. Three ways to show your Mac.</text>
+
+  <!-- Standard -->
+  <g transform="translate(30,80)">
+    <g clip-path="url(#screen)" filter="url(#shadow)">
+      <rect width="360" height="230" fill="url(#wall)"/>
+      <use href="#icons"/>
+      <use href="#winBack"/>
+      <use href="#winFront"/>
+      <use href="#menubar"/>
+    </g>
+    <text x="180" y="268" fill="#f8fafc" font-size="20" font-weight="600" text-anchor="middle">Standard</text>
+    <text x="180" y="294" fill="#94a3b8" font-size="15" text-anchor="middle">Desktop as usual</text>
+    <text x="180" y="320" fill="#64748b" font-size="13" text-anchor="middle">⌃⌥S</text>
+  </g>
+
+  <!-- Ambience -->
+  <g transform="translate(420,80)">
+    <g clip-path="url(#screen)" filter="url(#shadow)">
+      <g filter="url(#blur)">
+        <rect width="360" height="230" fill="url(#wall)"/>
+        <use href="#icons"/>
+      </g>
+      <rect width="360" height="230" fill="#0f172a" opacity="0.15"/>
+      <use href="#winBack"/>
+      <use href="#winFront"/>
+      <use href="#menubar"/>
+    </g>
+    <text x="180" y="268" fill="#f8fafc" font-size="20" font-weight="600" text-anchor="middle">Ambience</text>
+    <text x="180" y="294" fill="#94a3b8" font-size="15" text-anchor="middle">Calm the desktop, keep every app</text>
+    <text x="180" y="320" fill="#64748b" font-size="13" text-anchor="middle">⌃⌥A</text>
+  </g>
+
+  <!-- Focus -->
+  <g transform="translate(810,80)">
+    <g clip-path="url(#screen)" filter="url(#shadow)">
+      <g filter="url(#blur)">
+        <rect width="360" height="230" fill="url(#wall)"/>
+        <use href="#icons"/>
+        <use href="#winBack"/>
+      </g>
+      <rect width="360" height="230" fill="#0f172a" opacity="0.45"/>
+      <use href="#winFront"/>
+      <use href="#menubar"/>
+    </g>
+    <text x="180" y="268" fill="#f8fafc" font-size="20" font-weight="600" text-anchor="middle">Focus</text>
+    <text x="180" y="294" fill="#94a3b8" font-size="15" text-anchor="middle">Keep only the active app clear</text>
+    <text x="180" y="320" fill="#64748b" font-size="13" text-anchor="middle">⌃⌥F</text>
+  </g>
+
+  <text x="600" y="438" fill="#64748b" font-size="14" text-anchor="middle">Hold ⌥ Option any time to peek at the real desktop</text>
+</svg>

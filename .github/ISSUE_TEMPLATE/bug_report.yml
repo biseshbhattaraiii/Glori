@@ -1,0 +1,47 @@
+name: Bug report
+description: Something in Glori does not work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Switch to Focus mode
+        2. Click on ...
+        3. See ...
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Which part of Glori?
+      multiple: true
+      options: [Ambience, Focus, Rapid Takes, Shortcuts, Settings, Multiple displays, Other]
+  - type: input
+    id: glori-version
+    attributes:
+      label: Glori version
+      description: Shown in Finder > Get Info on Glori.app
+      placeholder: "0.3.0"
+    validations:
+      required: true
+  - type: input
+    id: macos-version
+    attributes:
+      label: macOS version
+      placeholder: "macOS 15.2"
+    validations:
+      required: true
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots or recording
+      description: Drag files here. Please blur anything private.
